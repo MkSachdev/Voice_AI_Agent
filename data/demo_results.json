@@ -38,7 +38,7 @@
         "visit_id": "V001",
         "customer_id": "C001",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC",
         "status": "booked"
@@ -47,7 +47,7 @@
         "visit_id": "V002",
         "customer_id": "C002",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -56,7 +56,7 @@
         "visit_id": "V003",
         "customer_id": "C003",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -65,7 +65,7 @@
         "visit_id": "V004",
         "customer_id": "C004",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -74,7 +74,7 @@
         "visit_id": "V005",
         "customer_id": "C005",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -83,7 +83,7 @@
         "visit_id": "V006",
         "customer_id": "C006",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "microwave",
         "status": "booked"
@@ -92,7 +92,7 @@
         "visit_id": "V007",
         "customer_id": "C007",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "AC",
         "status": "booked"
@@ -101,7 +101,7 @@
         "visit_id": "V008",
         "customer_id": "C008",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -110,7 +110,7 @@
         "visit_id": "V009",
         "customer_id": "C009",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -119,7 +119,7 @@
         "visit_id": "V010",
         "customer_id": "C010",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "13:00-14:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -195,7 +195,7 @@
         "visit_id": "V001",
         "customer_id": "C001",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC",
         "status": "booked"
@@ -204,7 +204,7 @@
         "visit_id": "V002",
         "customer_id": "C002",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -213,7 +213,7 @@
         "visit_id": "V003",
         "customer_id": "C003",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -222,7 +222,7 @@
         "visit_id": "V004",
         "customer_id": "C004",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -231,7 +231,7 @@
         "visit_id": "V005",
         "customer_id": "C005",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -240,7 +240,7 @@
         "visit_id": "V006",
         "customer_id": "C006",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "microwave",
         "status": "booked"
@@ -249,7 +249,7 @@
         "visit_id": "V007",
         "customer_id": "C007",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "AC",
         "status": "booked"
@@ -258,7 +258,7 @@
         "visit_id": "V008",
         "customer_id": "C008",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -267,7 +267,7 @@
         "visit_id": "V009",
         "customer_id": "C009",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -276,7 +276,7 @@
         "visit_id": "V010",
         "customer_id": "C010",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "13:00-14:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -370,7 +370,7 @@
         "customer_id": "C011",
         "visit_id": "V011",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC"
       }
@@ -380,7 +380,7 @@
         "visit_id": "V002",
         "customer_id": "C002",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -389,7 +389,7 @@
         "visit_id": "V003",
         "customer_id": "C003",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -398,7 +398,7 @@
         "visit_id": "V004",
         "customer_id": "C004",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -407,7 +407,7 @@
         "visit_id": "V005",
         "customer_id": "C005",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -416,7 +416,7 @@
         "visit_id": "V006",
         "customer_id": "C006",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "microwave",
         "status": "booked"
@@ -425,7 +425,7 @@
         "visit_id": "V007",
         "customer_id": "C007",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "AC",
         "status": "booked"
@@ -434,7 +434,7 @@
         "visit_id": "V008",
         "customer_id": "C008",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -443,7 +443,7 @@
         "visit_id": "V009",
         "customer_id": "C009",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -452,7 +452,7 @@
         "visit_id": "V010",
         "customer_id": "C010",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "13:00-14:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -461,7 +461,7 @@
         "visit_id": "V011",
         "customer_id": "C011",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC",
         "status": "booked",
@@ -554,7 +554,7 @@
         "visit_id": "V001",
         "customer_id": "C001",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC",
         "status": "booked"
@@ -563,7 +563,7 @@
         "visit_id": "V002",
         "customer_id": "C002",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -572,7 +572,7 @@
         "visit_id": "V003",
         "customer_id": "C003",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -581,7 +581,7 @@
         "visit_id": "V004",
         "customer_id": "C004",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -590,7 +590,7 @@
         "visit_id": "V005",
         "customer_id": "C005",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -599,7 +599,7 @@
         "visit_id": "V006",
         "customer_id": "C006",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "microwave",
         "status": "booked"
@@ -608,7 +608,7 @@
         "visit_id": "V007",
         "customer_id": "C007",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "AC",
         "status": "booked"
@@ -617,7 +617,7 @@
         "visit_id": "V008",
         "customer_id": "C008",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -626,7 +626,7 @@
         "visit_id": "V009",
         "customer_id": "C009",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -635,7 +635,7 @@
         "visit_id": "V010",
         "customer_id": "C010",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "13:00-14:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -726,7 +726,7 @@
         "visit_id": "V001",
         "customer_id": "C001",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC",
         "status": "booked"
@@ -735,7 +735,7 @@
         "visit_id": "V002",
         "customer_id": "C002",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -744,7 +744,7 @@
         "visit_id": "V003",
         "customer_id": "C003",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -753,7 +753,7 @@
         "visit_id": "V004",
         "customer_id": "C004",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -762,7 +762,7 @@
         "visit_id": "V005",
         "customer_id": "C005",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -771,7 +771,7 @@
         "visit_id": "V006",
         "customer_id": "C006",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "microwave",
         "status": "booked"
@@ -780,7 +780,7 @@
         "visit_id": "V007",
         "customer_id": "C007",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "AC",
         "status": "booked"
@@ -789,7 +789,7 @@
         "visit_id": "V008",
         "customer_id": "C008",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -798,7 +798,7 @@
         "visit_id": "V009",
         "customer_id": "C009",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -807,7 +807,7 @@
         "visit_id": "V010",
         "customer_id": "C010",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "13:00-14:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -886,7 +886,7 @@
         "visit_id": "V001",
         "customer_id": "C001",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC",
         "status": "booked"
@@ -895,7 +895,7 @@
         "visit_id": "V002",
         "customer_id": "C002",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -904,7 +904,7 @@
         "visit_id": "V003",
         "customer_id": "C003",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -913,7 +913,7 @@
         "visit_id": "V004",
         "customer_id": "C004",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -922,7 +922,7 @@
         "visit_id": "V005",
         "customer_id": "C005",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -931,7 +931,7 @@
         "visit_id": "V006",
         "customer_id": "C006",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "microwave",
         "status": "booked"
@@ -940,7 +940,7 @@
         "visit_id": "V007",
         "customer_id": "C007",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "AC",
         "status": "booked"
@@ -949,7 +949,7 @@
         "visit_id": "V008",
         "customer_id": "C008",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -958,7 +958,7 @@
         "visit_id": "V009",
         "customer_id": "C009",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -967,7 +967,7 @@
         "visit_id": "V010",
         "customer_id": "C010",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "13:00-14:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -1046,7 +1046,7 @@
         "visit_id": "V001",
         "customer_id": "C001",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC",
         "status": "booked"
@@ -1055,7 +1055,7 @@
         "visit_id": "V002",
         "customer_id": "C002",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -1064,7 +1064,7 @@
         "visit_id": "V003",
         "customer_id": "C003",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -1073,7 +1073,7 @@
         "visit_id": "V004",
         "customer_id": "C004",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -1082,7 +1082,7 @@
         "visit_id": "V005",
         "customer_id": "C005",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -1091,7 +1091,7 @@
         "visit_id": "V006",
         "customer_id": "C006",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "microwave",
         "status": "booked"
@@ -1100,7 +1100,7 @@
         "visit_id": "V007",
         "customer_id": "C007",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "AC",
         "status": "booked"
@@ -1109,7 +1109,7 @@
         "visit_id": "V008",
         "customer_id": "C008",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -1118,7 +1118,7 @@
         "visit_id": "V009",
         "customer_id": "C009",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -1127,7 +1127,7 @@
         "visit_id": "V010",
         "customer_id": "C010",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "13:00-14:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -1205,7 +1205,7 @@
         "visit_id": "V001",
         "customer_id": "C001",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "AC",
         "status": "booked"
@@ -1214,7 +1214,7 @@
         "visit_id": "V002",
         "customer_id": "C002",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -1223,7 +1223,7 @@
         "visit_id": "V003",
         "customer_id": "C003",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "09:00-10:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -1232,7 +1232,7 @@
         "visit_id": "V004",
         "customer_id": "C004",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -1241,7 +1241,7 @@
         "visit_id": "V005",
         "customer_id": "C005",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -1250,7 +1250,7 @@
         "visit_id": "V006",
         "customer_id": "C006",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "10:00-11:00",
         "appliance": "microwave",
         "status": "booked"
@@ -1259,7 +1259,7 @@
         "visit_id": "V007",
         "customer_id": "C007",
         "technician_id": "T01",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "AC",
         "status": "booked"
@@ -1268,7 +1268,7 @@
         "visit_id": "V008",
         "customer_id": "C008",
         "technician_id": "T02",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "washing machine",
         "status": "booked"
@@ -1277,7 +1277,7 @@
         "visit_id": "V009",
         "customer_id": "C009",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "11:00-12:00",
         "appliance": "refrigerator",
         "status": "booked"
@@ -1286,7 +1286,7 @@
         "visit_id": "V010",
         "customer_id": "C010",
         "technician_id": "T03",
-        "scheduled_date": "2026-12-28",
+        "scheduled_date": "2026-12-29",
         "slot": "13:00-14:00",
         "appliance": "washing machine",
         "status": "booked"

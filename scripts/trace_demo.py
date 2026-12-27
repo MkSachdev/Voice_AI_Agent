@@ -18,19 +18,19 @@ from dotenv import load_dotenv
 
 load_dotenv(ROOT / ".env")
 os.environ.setdefault("LANGCHAIN_TRACING_V2", "true")
-os.environ.setdefault("LANGCHAIN_PROJECT", "shramii-voice-ai-agent")
+os.environ.setdefault("LANGCHAIN_PROJECT", "voice-ai-agent")
 
 from langsmith import traceable
 
 from app.simulation import TEST_CASES, run_case
 
 
-@traceable(name="shramii_successful_case_3", run_type="chain", tags=["shramii", "successful-trace"])
+@traceable(name="voice_ai_agent_successful_case_3", run_type="chain", tags=["voice-ai-agent", "successful-trace"])
 def successful_trace():
     return run_case(TEST_CASES[2])
 
 
-@traceable(name="shramii_intentional_failed_trace", run_type="chain", tags=["shramii", "failed-trace", "intentional"])
+@traceable(name="voice_ai_agent_intentional_failed_trace", run_type="chain", tags=["voice-ai-agent", "failed-trace", "intentional"])
 def failed_trace():
     case = dict(TEST_CASES[0])
     case["id"] = "intentional-failure"
@@ -49,7 +49,7 @@ def main() -> None:
         failed_trace()
     except RuntimeError as exc:
         print(f"Expected intentional failure: {exc}")
-    print("Open the LangSmith project 'shramii-voice-ai-agent' and export both traces.")
+    print("Open the LangSmith project 'voice-ai-agent' and export both traces.")
 
 
 if __name__ == "__main__":

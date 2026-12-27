@@ -31,7 +31,7 @@ class MockChatModel(BaseChatModel):
 
     @property
     def _llm_type(self) -> str:
-        return "shramii_mock_chat_model"
+        return "voice_ai_agent_deterministic_chat_model"
 
     def _generate(
         self,

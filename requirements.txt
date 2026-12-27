@@ -1,4 +1,4 @@
-# Voice AI Agent — Shramii AI/ML Intern Assignment
+# Voice AI Agent — demo dependencies
 # Core agent framework
 langgraph>=0.2.0
 langchain>=0.3.0

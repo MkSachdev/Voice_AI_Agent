@@ -1,6 +1,6 @@
 # Test-case results
 
-Mock service date: **2026-12-28** (tomorrow in Asia/Kolkata). All phone numbers and customers are mock data.
+Mock service date: **2026-12-29** (tomorrow in Asia/Kolkata). All phone numbers and customers are mock data.
 
 The offline demo uses a deterministic LangChain mock model. With `OPENAI_API_KEY`, the same LangChain prompts and parsers can use a live chat model.
 
@@ -75,7 +75,7 @@ The offline demo uses a deterministic LangChain mock model. With `OPENAI_API_KEY
     "customer_id": "C011",
     "visit_id": "V011",
     "technician_id": "T01",
-    "scheduled_date": "2026-12-28",
+    "scheduled_date": "2026-12-29",
     "slot": "09:00-10:00",
     "appliance": "AC"
   }

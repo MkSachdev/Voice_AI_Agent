@@ -1,7 +1,7 @@
 """Deterministic, bilingual extraction used by the offline mock model.
 
 The same Pydantic schema is used with a real LangChain chat model when an API key is
-provided. Keeping a deterministic model makes the assignment demo reproducible and
+provided. Keeping a deterministic model makes the demo reproducible and
 free to run in a sandbox.
 """
 from __future__ import annotations

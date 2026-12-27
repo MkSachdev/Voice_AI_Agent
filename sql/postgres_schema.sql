@@ -1,4 +1,4 @@
--- PostgreSQL schema for the Shramii voice AI agent demo.
+-- PostgreSQL schema for the Voice AI agent demo.
 -- Run with: psql "$DATABASE_URL" -f sql/postgres_schema.sql
 
 CREATE TABLE IF NOT EXISTS customers (

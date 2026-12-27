@@ -1,4 +1,4 @@
-"""Executable text simulation for the eight assignment test cases."""
+"""Executable text simulation for the eight demo test cases."""
 from __future__ import annotations
 
 import os
@@ -126,9 +126,9 @@ def run_case(case: dict, data: dict | None = None) -> dict[str, Any]:
         from langsmith import traceable
 
         traced = traceable(
-            name=f"shramii_case_{case['id']}",
+            name=f"voice_ai_agent_case_{case['id']}",
             run_type="chain",
-            tags=["shramii", "voice-ai-agent", f"case-{case['id']}"],
+            tags=["voice-ai-agent", f"case-{case['id']}"],
         )(_run_case)
         return traced(case, data)
     return _run_case(case, data)

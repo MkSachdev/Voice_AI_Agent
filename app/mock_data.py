@@ -1,4 +1,4 @@
-"""Mock data for the assignment. No real phone numbers or customer data are used."""
+"""Demo data for the project. No real phone numbers or customer data are used."""
 from __future__ import annotations
 
 from datetime import datetime, timedelta
@@ -16,7 +16,7 @@ SLOTS = [
 
 
 def service_date() -> str:
-    """Return tomorrow in the assignment's Indian timezone (override for reproducible demos)."""
+    """Return tomorrow in the demo's Indian timezone (override for reproducible demos)."""
     import os
 
     if os.getenv("TOMORROW_DATE"):

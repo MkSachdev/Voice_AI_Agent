@@ -12,7 +12,7 @@ except ImportError:  # pragma: no cover
 
 
 class MongoRepository:
-    def __init__(self, uri: str | None = None, database: str = "shramii") -> None:
+    def __init__(self, uri: str | None = None, database: str = "voice_ai_agent") -> None:
         self.uri = uri or os.getenv("MONGO_URL")
         self.client = None
         self.db = None

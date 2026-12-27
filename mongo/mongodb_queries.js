@@ -1,5 +1,5 @@
 // Run in the MongoDB shell after the demo has saved a run.
-// Database name: shramii
+// Database name: voice_ai_agent
 
 // One saved transcript document (also included as data/mongo_saved_document.json):
 db.call_transcripts.findOne({ call_id: "case-6" });
