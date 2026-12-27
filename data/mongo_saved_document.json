@@ -1,0 +1,21 @@
+{
+  "call_id": "case-6",
+  "visit_id": "V004",
+  "customer_id": "C004",
+  "events": [
+    {
+      "type": "agent_prompt",
+      "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      "type": "text",
+      "value": "There is a burning smell from the refrigerator"
+    }
+  ],
+  "extracted_json": {},
+  "rag_answer": null,
+  "decision": "urgent_human_handoff",
+  "reason": "Burning smell or fire risk requires urgent human assistance; stop using the appliance.",
+  "human_review": true,
+  "created_at": "2026-12-27T18:03:22.705805+00:00"
+}

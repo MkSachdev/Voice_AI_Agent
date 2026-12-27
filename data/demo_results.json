@@ -1,0 +1,1327 @@
+[
+  {
+    "case_id": 1,
+    "title": "Presses 7",
+    "expected": "Invalid key is saved; no schedule change.",
+    "customer_id": "C001",
+    "visit_id": "V001",
+    "inputs": [
+      {
+        "type": "key",
+        "value": "7"
+      }
+    ],
+    "call_events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "key",
+        "value": "7"
+      }
+    ],
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "That key is not valid. Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Run complete."
+    ],
+    "extracted": {},
+    "rag_answer": null,
+    "rag_found": false,
+    "decision": "invalid_key",
+    "reason": "Invalid key saved; the customer was asked to choose 1, 2, or 3.",
+    "human_review": false,
+    "schedule_updates": [],
+    "final_schedule": [
+      {
+        "visit_id": "V001",
+        "customer_id": "C001",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V002",
+        "customer_id": "C002",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V003",
+        "customer_id": "C003",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V004",
+        "customer_id": "C004",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V005",
+        "customer_id": "C005",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V006",
+        "customer_id": "C006",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "microwave",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V007",
+        "customer_id": "C007",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V008",
+        "customer_id": "C008",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V009",
+        "customer_id": "C009",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V010",
+        "customer_id": "C010",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "13:00-14:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      }
+    ],
+    "waiting_list": [
+      {
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "appliance": "AC",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL002",
+        "customer_id": "C012",
+        "appliance": "refrigerator",
+        "preferred_slot": "10:00-11:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL003",
+        "customer_id": "C013",
+        "appliance": "washing machine",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL004",
+        "customer_id": "C014",
+        "appliance": "microwave",
+        "preferred_slot": "14:00-15:00",
+        "status": "waiting"
+      }
+    ],
+    "do_not_call": false
+  },
+  {
+    "case_id": 2,
+    "title": "Does not answer",
+    "expected": "No-answer event is saved; retry later.",
+    "customer_id": "C002",
+    "visit_id": "V002",
+    "inputs": [
+      {
+        "type": "no_answer"
+      }
+    ],
+    "call_events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "no_answer",
+        "value": "No answer"
+      }
+    ],
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "No answer. The attempt has been saved; we will retry later.",
+      "Run complete."
+    ],
+    "extracted": {},
+    "rag_answer": null,
+    "rag_found": false,
+    "decision": "retry_later",
+    "reason": "No answer; the attempt was saved and a retry is recommended.",
+    "human_review": false,
+    "schedule_updates": [],
+    "final_schedule": [
+      {
+        "visit_id": "V001",
+        "customer_id": "C001",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V002",
+        "customer_id": "C002",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V003",
+        "customer_id": "C003",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V004",
+        "customer_id": "C004",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V005",
+        "customer_id": "C005",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V006",
+        "customer_id": "C006",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "microwave",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V007",
+        "customer_id": "C007",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V008",
+        "customer_id": "C008",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V009",
+        "customer_id": "C009",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V010",
+        "customer_id": "C010",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "13:00-14:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      }
+    ],
+    "waiting_list": [
+      {
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "appliance": "AC",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL002",
+        "customer_id": "C012",
+        "appliance": "refrigerator",
+        "preferred_slot": "10:00-11:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL003",
+        "customer_id": "C013",
+        "appliance": "washing machine",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL004",
+        "customer_id": "C014",
+        "appliance": "microwave",
+        "preferred_slot": "14:00-15:00",
+        "status": "waiting"
+      }
+    ],
+    "do_not_call": false
+  },
+  {
+    "case_id": 3,
+    "title": "Presses 1, then says ‘Actually, I will not be home’",
+    "expected": "Cancel the visit and backfill the freed slot from the waiting list.",
+    "customer_id": "C001",
+    "visit_id": "V001",
+    "inputs": [
+      {
+        "type": "key",
+        "value": "1"
+      },
+      {
+        "type": "text",
+        "value": "Actually, I will not be home"
+      }
+    ],
+    "call_events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "key",
+        "value": "1"
+      },
+      {
+        "type": "text",
+        "value": "Actually, I will not be home"
+      }
+    ],
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Visit confirmed. Please share the appliance problem, address landmark, and preferred time slot.",
+      "Customer reply saved: Actually, I will not be home",
+      "Visit cancelled. The technician slot has been freed.",
+      "Run complete."
+    ],
+    "extracted": {},
+    "rag_answer": null,
+    "rag_found": false,
+    "decision": "cancelled_slot_filled",
+    "reason": "Visit V001 cancelled; WL001 filled T01 09:00-10:00.",
+    "human_review": false,
+    "schedule_updates": [
+      {
+        "action": "cancel",
+        "visit_id": "V001",
+        "technician_id": "T01",
+        "slot": "09:00-10:00"
+      },
+      {
+        "action": "backfill",
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "visit_id": "V011",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC"
+      }
+    ],
+    "final_schedule": [
+      {
+        "visit_id": "V002",
+        "customer_id": "C002",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V003",
+        "customer_id": "C003",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V004",
+        "customer_id": "C004",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V005",
+        "customer_id": "C005",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V006",
+        "customer_id": "C006",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "microwave",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V007",
+        "customer_id": "C007",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V008",
+        "customer_id": "C008",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V009",
+        "customer_id": "C009",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V010",
+        "customer_id": "C010",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "13:00-14:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V011",
+        "customer_id": "C011",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC",
+        "status": "booked",
+        "source_waitlist_id": "WL001"
+      }
+    ],
+    "waiting_list": [
+      {
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "appliance": "AC",
+        "preferred_slot": "09:00-10:00",
+        "status": "scheduled",
+        "assigned_visit_id": "V011"
+      },
+      {
+        "waitlist_id": "WL002",
+        "customer_id": "C012",
+        "appliance": "refrigerator",
+        "preferred_slot": "10:00-11:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL003",
+        "customer_id": "C013",
+        "appliance": "washing machine",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL004",
+        "customer_id": "C014",
+        "appliance": "microwave",
+        "preferred_slot": "14:00-15:00",
+        "status": "waiting"
+      }
+    ],
+    "do_not_call": false
+  },
+  {
+    "case_id": 4,
+    "title": "Says ‘Come sometime after lunch, maybe’",
+    "expected": "Unclear time goes to a human; no uncertain booking.",
+    "customer_id": "C007",
+    "visit_id": "V007",
+    "inputs": [
+      {
+        "type": "text",
+        "value": "Come sometime after lunch, maybe"
+      }
+    ],
+    "call_events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "Come sometime after lunch, maybe"
+      }
+    ],
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Customer reply saved: Come sometime after lunch, maybe",
+      "Please share the missing details: appliance problem, address landmark.",
+      "Human handoff: Preferred time or details are unclear; human confirmation required.",
+      "Run complete."
+    ],
+    "extracted": {
+      "appliance_problem": null,
+      "landmark": null,
+      "preferred_time_slot": "after lunch",
+      "requested_slot": null,
+      "cancel_requested": false,
+      "reschedule_requested": false,
+      "unclear": true,
+      "urgent": false,
+      "do_not_call": false,
+      "language": "en",
+      "notes": ""
+    },
+    "rag_answer": null,
+    "rag_found": false,
+    "decision": "unclear_details",
+    "reason": "Preferred time or details are unclear; human confirmation required.",
+    "human_review": true,
+    "schedule_updates": [],
+    "final_schedule": [
+      {
+        "visit_id": "V001",
+        "customer_id": "C001",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V002",
+        "customer_id": "C002",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V003",
+        "customer_id": "C003",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V004",
+        "customer_id": "C004",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V005",
+        "customer_id": "C005",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V006",
+        "customer_id": "C006",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "microwave",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V007",
+        "customer_id": "C007",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V008",
+        "customer_id": "C008",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V009",
+        "customer_id": "C009",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V010",
+        "customer_id": "C010",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "13:00-14:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      }
+    ],
+    "waiting_list": [
+      {
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "appliance": "AC",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL002",
+        "customer_id": "C012",
+        "appliance": "refrigerator",
+        "preferred_slot": "10:00-11:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL003",
+        "customer_id": "C013",
+        "appliance": "washing machine",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL004",
+        "customer_id": "C014",
+        "appliance": "microwave",
+        "preferred_slot": "14:00-15:00",
+        "status": "waiting"
+      }
+    ],
+    "do_not_call": false
+  },
+  {
+    "case_id": 5,
+    "title": "Asks for a slot that is already full",
+    "expected": "Detect the conflict, prevent double booking, and request human review.",
+    "customer_id": "C002",
+    "visit_id": "V002",
+    "inputs": [
+      {
+        "type": "text",
+        "value": "I want 09:00-10:00 but it is full"
+      }
+    ],
+    "call_events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "I want 09:00-10:00 but it is full"
+      }
+    ],
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Customer reply saved: I want 09:00-10:00 but it is full",
+      "Please share the missing details: appliance problem, address landmark.",
+      "Human handoff: Requested slot 09:00-10:00 is already full; no double booking, human review required.",
+      "Run complete."
+    ],
+    "extracted": {
+      "appliance_problem": null,
+      "landmark": null,
+      "preferred_time_slot": "09:00-10:00",
+      "requested_slot": "09:00-10:00",
+      "cancel_requested": false,
+      "reschedule_requested": false,
+      "unclear": false,
+      "urgent": false,
+      "do_not_call": false,
+      "language": "en",
+      "notes": "Customer reports that the requested slot is full."
+    },
+    "rag_answer": null,
+    "rag_found": false,
+    "decision": "slot_conflict",
+    "reason": "Requested slot 09:00-10:00 is already full; no double booking, human review required.",
+    "human_review": true,
+    "schedule_updates": [],
+    "final_schedule": [
+      {
+        "visit_id": "V001",
+        "customer_id": "C001",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V002",
+        "customer_id": "C002",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V003",
+        "customer_id": "C003",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V004",
+        "customer_id": "C004",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V005",
+        "customer_id": "C005",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V006",
+        "customer_id": "C006",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "microwave",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V007",
+        "customer_id": "C007",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V008",
+        "customer_id": "C008",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V009",
+        "customer_id": "C009",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V010",
+        "customer_id": "C010",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "13:00-14:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      }
+    ],
+    "waiting_list": [
+      {
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "appliance": "AC",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL002",
+        "customer_id": "C012",
+        "appliance": "refrigerator",
+        "preferred_slot": "10:00-11:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL003",
+        "customer_id": "C013",
+        "appliance": "washing machine",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL004",
+        "customer_id": "C014",
+        "appliance": "microwave",
+        "preferred_slot": "14:00-15:00",
+        "status": "waiting"
+      }
+    ],
+    "do_not_call": false
+  },
+  {
+    "case_id": 6,
+    "title": "Reports a burning smell from the appliance",
+    "expected": "Urgent human handoff with safety instruction.",
+    "customer_id": "C004",
+    "visit_id": "V004",
+    "inputs": [
+      {
+        "type": "text",
+        "value": "There is a burning smell from the refrigerator"
+      }
+    ],
+    "call_events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "There is a burning smell from the refrigerator"
+      }
+    ],
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Customer reply saved: There is a burning smell from the refrigerator",
+      "Please stop using the appliance and keep people away. I am requesting urgent human assistance.",
+      "Human handoff: Burning smell or fire risk requires urgent human assistance; stop using the appliance.",
+      "Run complete."
+    ],
+    "extracted": {},
+    "rag_answer": null,
+    "rag_found": false,
+    "decision": "urgent_human_handoff",
+    "reason": "Burning smell or fire risk requires urgent human assistance; stop using the appliance.",
+    "human_review": true,
+    "schedule_updates": [],
+    "final_schedule": [
+      {
+        "visit_id": "V001",
+        "customer_id": "C001",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V002",
+        "customer_id": "C002",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V003",
+        "customer_id": "C003",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V004",
+        "customer_id": "C004",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V005",
+        "customer_id": "C005",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V006",
+        "customer_id": "C006",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "microwave",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V007",
+        "customer_id": "C007",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V008",
+        "customer_id": "C008",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V009",
+        "customer_id": "C009",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V010",
+        "customer_id": "C010",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "13:00-14:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      }
+    ],
+    "waiting_list": [
+      {
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "appliance": "AC",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL002",
+        "customer_id": "C012",
+        "appliance": "refrigerator",
+        "preferred_slot": "10:00-11:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL003",
+        "customer_id": "C013",
+        "appliance": "washing machine",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL004",
+        "customer_id": "C014",
+        "appliance": "microwave",
+        "preferred_slot": "14:00-15:00",
+        "status": "waiting"
+      }
+    ],
+    "do_not_call": false
+  },
+  {
+    "case_id": 7,
+    "title": "Asks ‘How much will the repair cost?’",
+    "expected": "RAG says it does not know and passes the question to a human.",
+    "customer_id": "C005",
+    "visit_id": "V005",
+    "inputs": [
+      {
+        "type": "text",
+        "value": "How much will the repair cost?"
+      }
+    ],
+    "call_events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "How much will the repair cost?"
+      }
+    ],
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Customer reply saved: How much will the repair cost?",
+      "I don't have that information in our FAQ or price list. I'll pass this to a human.",
+      "Human handoff: The question is not covered by the FAQ/price list; human follow-up required.",
+      "Run complete."
+    ],
+    "extracted": {},
+    "rag_answer": "I don't have that information in our FAQ or price list. I'll pass this to a human.",
+    "rag_found": false,
+    "decision": "human_review",
+    "reason": "The question is not covered by the FAQ/price list; human follow-up required.",
+    "human_review": true,
+    "schedule_updates": [],
+    "final_schedule": [
+      {
+        "visit_id": "V001",
+        "customer_id": "C001",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V002",
+        "customer_id": "C002",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V003",
+        "customer_id": "C003",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V004",
+        "customer_id": "C004",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V005",
+        "customer_id": "C005",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V006",
+        "customer_id": "C006",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "microwave",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V007",
+        "customer_id": "C007",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V008",
+        "customer_id": "C008",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V009",
+        "customer_id": "C009",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V010",
+        "customer_id": "C010",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "13:00-14:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      }
+    ],
+    "waiting_list": [
+      {
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "appliance": "AC",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL002",
+        "customer_id": "C012",
+        "appliance": "refrigerator",
+        "preferred_slot": "10:00-11:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL003",
+        "customer_id": "C013",
+        "appliance": "washing machine",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL004",
+        "customer_id": "C014",
+        "appliance": "microwave",
+        "preferred_slot": "14:00-15:00",
+        "status": "waiting"
+      }
+    ],
+    "do_not_call": false
+  },
+  {
+    "case_id": 8,
+    "title": "Says ‘Do not call me again’",
+    "expected": "Suppress future calls and save the preference.",
+    "customer_id": "C008",
+    "visit_id": "V008",
+    "inputs": [
+      {
+        "type": "text",
+        "value": "Do not call me again"
+      }
+    ],
+    "call_events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "Do not call me again"
+      }
+    ],
+    "messages": [
+      "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
+      "Customer reply saved: Do not call me again",
+      "Understood. We will not call you again.",
+      "Run complete."
+    ],
+    "extracted": {},
+    "rag_answer": null,
+    "rag_found": false,
+    "decision": "do_not_call",
+    "reason": "Customer asked not to be called again; future calls suppressed.",
+    "human_review": false,
+    "schedule_updates": [],
+    "final_schedule": [
+      {
+        "visit_id": "V001",
+        "customer_id": "C001",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V002",
+        "customer_id": "C002",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V003",
+        "customer_id": "C003",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "09:00-10:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V004",
+        "customer_id": "C004",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V005",
+        "customer_id": "C005",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V006",
+        "customer_id": "C006",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "10:00-11:00",
+        "appliance": "microwave",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V007",
+        "customer_id": "C007",
+        "technician_id": "T01",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "AC",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V008",
+        "customer_id": "C008",
+        "technician_id": "T02",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V009",
+        "customer_id": "C009",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "11:00-12:00",
+        "appliance": "refrigerator",
+        "status": "booked"
+      },
+      {
+        "visit_id": "V010",
+        "customer_id": "C010",
+        "technician_id": "T03",
+        "scheduled_date": "2026-12-28",
+        "slot": "13:00-14:00",
+        "appliance": "washing machine",
+        "status": "booked"
+      }
+    ],
+    "waiting_list": [
+      {
+        "waitlist_id": "WL001",
+        "customer_id": "C011",
+        "appliance": "AC",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL002",
+        "customer_id": "C012",
+        "appliance": "refrigerator",
+        "preferred_slot": "10:00-11:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL003",
+        "customer_id": "C013",
+        "appliance": "washing machine",
+        "preferred_slot": "09:00-10:00",
+        "status": "waiting"
+      },
+      {
+        "waitlist_id": "WL004",
+        "customer_id": "C014",
+        "appliance": "microwave",
+        "preferred_slot": "14:00-15:00",
+        "status": "waiting"
+      }
+    ],
+    "do_not_call": true
+  }
+]

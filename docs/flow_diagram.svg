@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L9,3 z" fill="#334155"/></marker>
+    <style>
+      .title{font:700 28px Arial,sans-serif;fill:#0f172a}.sub{font:16px Arial,sans-serif;fill:#475569}
+      .box{fill:#f8fafc;stroke:#2563eb;stroke-width:2}.agent{fill:#eff6ff;stroke:#2563eb;stroke-width:2}
+      .decision{fill:#fff7ed;stroke:#ea580c;stroke-width:2}.human{fill:#fef2f2;stroke:#dc2626;stroke-width:2}
+      .db{fill:#ecfdf5;stroke:#059669;stroke-width:2}.label{font:600 18px Arial,sans-serif;fill:#0f172a}
+      .small{font:14px Arial,sans-serif;fill:#334155}.edge{stroke:#334155;stroke-width:2;fill:none;marker-end:url(#arrow)}
+      .edgeLabel{font:12px Arial,sans-serif;fill:#475569}
+    </style>
+  </defs>
+  <rect width="1400" height="900" fill="white"/>
+  <text x="50" y="48" class="title">Voice AI Agent — LangGraph flow</text>
+  <text x="50" y="76" class="sub">Text simulation; the same state graph can be connected to telephony and speech later.</text>
+
+  <rect x="50" y="130" width="220" height="90" rx="12" class="box"/>
+  <text x="70" y="165" class="label">Customer input</text><text x="70" y="190" class="small">key / text / speech</text>
+  <rect x="340" y="130" width="250" height="90" rx="12" class="agent"/>
+  <text x="365" y="165" class="label">1. Calling agent</text><text x="365" y="190" class="small">IVR prompt + save every event</text>
+  <path d="M270 175 L335 175" class="edge"/>
+
+  <rect x="680" y="110" width="270" height="90" rx="12" class="agent"/>
+  <text x="705" y="145" class="label">2. Detail agent</text><text x="705" y="170" class="small">LangChain structured JSON</text><text x="705" y="190" class="small">Hindi / English free text</text>
+  <rect x="680" y="250" width="270" height="90" rx="12" class="agent"/>
+  <text x="705" y="285" class="label">RAG agent</text><text x="705" y="310" class="small">FAQ + price-list retrieval</text><text x="705" y="330" class="small">unknown → human</text>
+  <path d="M590 155 L675 155" class="edge"/><text x="600" y="140" class="edgeLabel">confirm</text>
+  <path d="M590 195 L675 285" class="edge"/><text x="600" y="245" class="edgeLabel">FAQ question</text>
+
+  <rect x="1040" y="180" width="270" height="110" rx="12" class="decision"/>
+  <text x="1065" y="215" class="label">3. Decision agent</text><text x="1065" y="240" class="small">schedule / backfill / route</text><text x="1065" y="262" class="small">one-line reason per choice</text>
+  <path d="M465 220 L465 225 L1000 225 L1035 225" class="edge"/>
+  <text x="700" y="215" class="edgeLabel">special cases</text>
+  <path d="M950 155 L1035 205" class="edge"/><path d="M950 295 L1035 255" class="edge"/>
+
+  <rect x="1040" y="370" width="270" height="100" rx="12" class="human"/>
+  <text x="1065" y="405" class="label">Human handoff</text><text x="1065" y="430" class="small">unclear • conflict • urgent</text><text x="1065" y="450" class="small">unknown FAQ answer</text>
+  <path d="M1175 290 L1175 365" class="edge"/>
+
+  <rect x="680" y="400" width="270" height="100" rx="12" class="db"/>
+  <text x="705" y="435" class="label">PostgreSQL</text><text x="705" y="460" class="small">visits + final_schedule</text><text x="705" y="480" class="small">waiting list + call responses</text>
+  <path d="M1040 235 L970 235 L970 395" class="edge"/>
+
+  <rect x="340" y="400" width="250" height="100" rx="12" class="db"/>
+  <text x="365" y="435" class="label">MongoDB</text><text x="365" y="460" class="small">transcripts + extracted JSON</text><text x="365" y="480" class="small">agent decision logs</text>
+  <path d="M680 450 L595 450" class="edge"/>
+
+  <rect x="50" y="590" width="1250" height="110" rx="12" class="box"/>
+  <text x="75" y="625" class="label">Guardrails and audit trail</text>
+  <text x="75" y="652" class="small">Unique technician + date + slot prevents double booking. Cancellation frees a slot; waiting list backfills it.</text>
+  <text x="75" y="677" class="small">No answer, wrong key, extracted JSON, RAG answer, decision and human handoff are all persisted.</text>
+  <path d="M1175 470 L1175 585" class="edge"/><path d="M815 500 L815 585" class="edge"/><path d="M465 500 L465 585" class="edge"/>
+
+  <rect x="50" y="755" width="1250" height="80" rx="12" class="agent"/>
+  <text x="75" y="790" class="label">Exact calling prompt</text>
+  <text x="75" y="815" class="small">“Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.”</text>
+</svg>
