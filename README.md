@@ -188,6 +188,6 @@ scripts/          Demo and tracing helpers
 tests/            Automated tests
 ```
 
-## Limitations
+## NOTE
 
-This is a text simulation with mock data, not a production telephony integration. No real calls are placed and no model training is performed. The integration design describes the APIs, webhooks, database tables, and failure handling needed for a production deployment.
+This is a mock text simulation. No real calls are placed and no model training is performed.
