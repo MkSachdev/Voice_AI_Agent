@@ -1,0 +1,123 @@
+voice_ai_agent> 
+voice_ai_agent> 
+voice_ai_agent> 
+voice_ai_agent> 
+voice_ai_agent> {
+  _id: ObjectId('6b322407a4a8bb1c06bb739e'),
+  call_id: 'case-6',
+  visit_id: 'V004',
+  customer_id: 'C004',
+  events: [
+    {
+      type: 'agent_prompt',
+      value: "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+    },
+    {
+      type: 'text',
+      value: 'There is a burning smell from the refrigerator'
+    }
+  ],
+  extracted_json: {},
+  rag_answer: null,
+  decision: 'urgent_human_handoff',
+  reason: 'Burning smell or fire risk requires urgent human assistance; stop using the appliance.',
+  human_review: true,
+  created_at: ISODate('2026-12-28T08:55:35.213Z')
+}
+voice_ai_agent> {
+  _id: ObjectId('6b322407a4a8bb1c06bb7399'),
+  call_id: 'case-4',
+  visit_id: 'V007',
+  customer_id: 'C007',
+  extracted_json: {
+    appliance_problem: null,
+    landmark: null,
+    preferred_time_slot: 'after lunch',
+    requested_slot: null,
+    cancel_requested: false,
+    reschedule_requested: false,
+    unclear: true,
+    urgent: false,
+    do_not_call: false,
+    language: 'en',
+    notes: ''
+  },
+  created_at: ISODate('2026-12-28T08:55:35.212Z')
+}
+voice_ai_agent> 
+voice_ai_agent> 
+voice_ai_agent> | | | [
+  {
+    call_id: 'case-4',
+    visit_id: 'V007',
+    decision: 'unclear_details',
+    reason: 'Preferred time or details are unclear; human confirmation required.',
+    human_review: true
+  },
+  {
+    call_id: 'case-5',
+    visit_id: 'V002',
+    decision: 'slot_conflict',
+    reason: 'Requested slot 09:00-10:00 is already full; no double booking, human review required.',
+    human_review: true
+  },
+  {
+    call_id: 'case-6',
+    visit_id: 'V004',
+    decision: 'urgent_human_handoff',
+    reason: 'Burning smell or fire risk requires urgent human assistance; stop using the appliance.',
+    human_review: true
+  },
+  {
+    call_id: 'case-7',
+    visit_id: 'V005',
+    decision: 'human_review',
+    reason: 'The question is not covered by the FAQ/price list; human follow-up required.',
+    human_review: true
+  }
+]
+voice_ai_agent> 
+voice_ai_agent> 
+voice_ai_agent> [
+  {
+    _id: ObjectId('6b322407a4a8bb1c06bb739a'),
+    call_id: 'case-4',
+    visit_id: 'V007',
+    decision: 'unclear_details',
+    reason: 'Preferred time or details are unclear; human confirmation required.',
+    human_review: true,
+    schedule_updates: [],
+    created_at: ISODate('2026-12-28T08:55:35.212Z')
+  },
+  {
+    _id: ObjectId('6b322407a4a8bb1c06bb739d'),
+    call_id: 'case-5',
+    visit_id: 'V002',
+    decision: 'slot_conflict',
+    reason: 'Requested slot 09:00-10:00 is already full; no double booking, human review required.',
+    human_review: true,
+    schedule_updates: [],
+    created_at: ISODate('2026-12-28T08:55:35.212Z')
+  },
+  {
+    _id: ObjectId('6b322407a4a8bb1c06bb73a0'),
+    call_id: 'case-6',
+    visit_id: 'V004',
+    decision: 'urgent_human_handoff',
+    reason: 'Burning smell or fire risk requires urgent human assistance; stop using the appliance.',
+    human_review: true,
+    schedule_updates: [],
+    created_at: ISODate('2026-12-28T08:55:35.213Z')
+  },
+  {
+    _id: ObjectId('6b322407a4a8bb1c06bb73a3'),
+    call_id: 'case-7',
+    visit_id: 'V005',
+    decision: 'human_review',
+    reason: 'The question is not covered by the FAQ/price list; human follow-up required.',
+    human_review: true,
+    schedule_updates: [],
+    created_at: ISODate('2026-12-28T08:55:35.214Z')
+  }
+]
+voice_ai_agent> 

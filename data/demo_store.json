@@ -6,7 +6,7 @@
       "customer_id": "C001",
       "type": "agent_prompt",
       "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
-      "created_at": "2026-12-27T18:31:51.510865+00:00"
+      "created_at": "2026-12-28T08:55:33.429359+00:00"
     },
     {
       "call_id": "case-1",
@@ -14,7 +14,7 @@
       "customer_id": "C001",
       "type": "key",
       "value": "7",
-      "created_at": "2026-12-27T18:31:51.510867+00:00"
+      "created_at": "2026-12-28T08:55:33.429361+00:00"
     },
     {
       "call_id": "case-2",
@@ -22,7 +22,7 @@
       "customer_id": "C002",
       "type": "agent_prompt",
       "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
-      "created_at": "2026-12-27T18:31:51.518308+00:00"
+      "created_at": "2026-12-28T08:55:33.437171+00:00"
     },
     {
       "call_id": "case-2",
@@ -30,7 +30,7 @@
       "customer_id": "C002",
       "type": "no_answer",
       "value": "No answer",
-      "created_at": "2026-12-27T18:31:51.518310+00:00"
+      "created_at": "2026-12-28T08:55:33.437173+00:00"
     },
     {
       "call_id": "case-3",
@@ -38,7 +38,7 @@
       "customer_id": "C001",
       "type": "agent_prompt",
       "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
-      "created_at": "2026-12-27T18:31:51.525814+00:00"
+      "created_at": "2026-12-28T08:55:33.445071+00:00"
     },
     {
       "call_id": "case-3",
@@ -46,7 +46,7 @@
       "customer_id": "C001",
       "type": "key",
       "value": "1",
-      "created_at": "2026-12-27T18:31:51.525815+00:00"
+      "created_at": "2026-12-28T08:55:33.445072+00:00"
     },
     {
       "call_id": "case-3",
@@ -54,7 +54,7 @@
       "customer_id": "C001",
       "type": "text",
       "value": "Actually, I will not be home",
-      "created_at": "2026-12-27T18:31:51.525816+00:00"
+      "created_at": "2026-12-28T08:55:33.445074+00:00"
     },
     {
       "call_id": "case-4",
@@ -62,7 +62,7 @@
       "customer_id": "C007",
       "type": "agent_prompt",
       "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
-      "created_at": "2026-12-27T18:31:51.535082+00:00"
+      "created_at": "2026-12-28T08:55:33.456756+00:00"
     },
     {
       "call_id": "case-4",
@@ -70,7 +70,7 @@
       "customer_id": "C007",
       "type": "text",
       "value": "Come sometime after lunch, maybe",
-      "created_at": "2026-12-27T18:31:51.535083+00:00"
+      "created_at": "2026-12-28T08:55:33.456758+00:00"
     },
     {
       "call_id": "case-5",
@@ -78,7 +78,7 @@
       "customer_id": "C002",
       "type": "agent_prompt",
       "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
-      "created_at": "2026-12-27T18:31:51.543646+00:00"
+      "created_at": "2026-12-28T08:55:33.466905+00:00"
     },
     {
       "call_id": "case-5",
@@ -86,7 +86,7 @@
       "customer_id": "C002",
       "type": "text",
       "value": "I want 09:00-10:00 but it is full",
-      "created_at": "2026-12-27T18:31:51.543648+00:00"
+      "created_at": "2026-12-28T08:55:33.466906+00:00"
     },
     {
       "call_id": "case-6",
@@ -94,7 +94,7 @@
       "customer_id": "C004",
       "type": "agent_prompt",
       "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
-      "created_at": "2026-12-27T18:31:51.550767+00:00"
+      "created_at": "2026-12-28T08:55:33.474822+00:00"
     },
     {
       "call_id": "case-6",
@@ -102,7 +102,7 @@
       "customer_id": "C004",
       "type": "text",
       "value": "There is a burning smell from the refrigerator",
-      "created_at": "2026-12-27T18:31:51.550768+00:00"
+      "created_at": "2026-12-28T08:55:33.474824+00:00"
     },
     {
       "call_id": "case-7",
@@ -110,7 +110,7 @@
       "customer_id": "C005",
       "type": "agent_prompt",
       "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
-      "created_at": "2026-12-27T18:31:51.559703+00:00"
+      "created_at": "2026-12-28T08:55:33.484187+00:00"
     },
     {
       "call_id": "case-7",
@@ -118,7 +118,7 @@
       "customer_id": "C005",
       "type": "text",
       "value": "How much will the repair cost?",
-      "created_at": "2026-12-27T18:31:51.559704+00:00"
+      "created_at": "2026-12-28T08:55:33.484188+00:00"
     },
     {
       "call_id": "case-8",
@@ -126,7 +126,7 @@
       "customer_id": "C008",
       "type": "agent_prompt",
       "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule.",
-      "created_at": "2026-12-27T18:31:51.566361+00:00"
+      "created_at": "2026-12-28T08:55:33.492102+00:00"
     },
     {
       "call_id": "case-8",
@@ -134,7 +134,7 @@
       "customer_id": "C008",
       "type": "text",
       "value": "Do not call me again",
-      "created_at": "2026-12-27T18:31:51.566363+00:00"
+      "created_at": "2026-12-28T08:55:33.492103+00:00"
     }
   ],
   "transcripts": [
@@ -157,7 +157,7 @@
       "decision": "invalid_key",
       "reason": "Invalid key saved; the customer was asked to choose 1, 2, or 3.",
       "human_review": false,
-      "created_at": "2026-12-27T18:31:51.510869+00:00"
+      "created_at": "2026-12-28T08:55:33.429363+00:00"
     },
     {
       "call_id": "case-2",
@@ -178,7 +178,7 @@
       "decision": "retry_later",
       "reason": "No answer; the attempt was saved and a retry is recommended.",
       "human_review": false,
-      "created_at": "2026-12-27T18:31:51.518312+00:00"
+      "created_at": "2026-12-28T08:55:33.437174+00:00"
     },
     {
       "call_id": "case-3",
@@ -203,7 +203,7 @@
       "decision": "cancelled_slot_filled",
       "reason": "Visit V001 cancelled; WL001 filled T01 09:00-10:00.",
       "human_review": false,
-      "created_at": "2026-12-27T18:31:51.525818+00:00"
+      "created_at": "2026-12-28T08:55:33.445075+00:00"
     },
     {
       "call_id": "case-4",
@@ -236,7 +236,7 @@
       "decision": "unclear_details",
       "reason": "Preferred time or details are unclear; human confirmation required.",
       "human_review": true,
-      "created_at": "2026-12-27T18:31:51.535085+00:00"
+      "created_at": "2026-12-28T08:55:33.456759+00:00"
     },
     {
       "call_id": "case-5",
@@ -269,7 +269,7 @@
       "decision": "slot_conflict",
       "reason": "Requested slot 09:00-10:00 is already full; no double booking, human review required.",
       "human_review": true,
-      "created_at": "2026-12-27T18:31:51.543650+00:00"
+      "created_at": "2026-12-28T08:55:33.466908+00:00"
     },
     {
       "call_id": "case-6",
@@ -290,7 +290,7 @@
       "decision": "urgent_human_handoff",
       "reason": "Burning smell or fire risk requires urgent human assistance; stop using the appliance.",
       "human_review": true,
-      "created_at": "2026-12-27T18:31:51.550770+00:00"
+      "created_at": "2026-12-28T08:55:33.474825+00:00"
     },
     {
       "call_id": "case-7",
@@ -311,7 +311,7 @@
       "decision": "human_review",
       "reason": "The question is not covered by the FAQ/price list; human follow-up required.",
       "human_review": true,
-      "created_at": "2026-12-27T18:31:51.559705+00:00"
+      "created_at": "2026-12-28T08:55:33.484190+00:00"
     },
     {
       "call_id": "case-8",
@@ -332,7 +332,7 @@
       "decision": "do_not_call",
       "reason": "Customer asked not to be called again; future calls suppressed.",
       "human_review": false,
-      "created_at": "2026-12-27T18:31:51.566365+00:00"
+      "created_at": "2026-12-28T08:55:33.492105+00:00"
     }
   ],
   "decision_logs": [
@@ -343,7 +343,7 @@
       "reason": "Invalid key saved; the customer was asked to choose 1, 2, or 3.",
       "human_review": false,
       "schedule_updates": [],
-      "created_at": "2026-12-27T18:31:51.510870+00:00"
+      "created_at": "2026-12-28T08:55:33.429364+00:00"
     },
     {
       "call_id": "case-2",
@@ -352,7 +352,7 @@
       "reason": "No answer; the attempt was saved and a retry is recommended.",
       "human_review": false,
       "schedule_updates": [],
-      "created_at": "2026-12-27T18:31:51.518314+00:00"
+      "created_at": "2026-12-28T08:55:33.437176+00:00"
     },
     {
       "call_id": "case-3",
@@ -378,7 +378,7 @@
           "appliance": "AC"
         }
       ],
-      "created_at": "2026-12-27T18:31:51.525819+00:00"
+      "created_at": "2026-12-28T08:55:33.445076+00:00"
     },
     {
       "call_id": "case-4",
@@ -387,7 +387,7 @@
       "reason": "Preferred time or details are unclear; human confirmation required.",
       "human_review": true,
       "schedule_updates": [],
-      "created_at": "2026-12-27T18:31:51.535086+00:00"
+      "created_at": "2026-12-28T08:55:33.456761+00:00"
     },
     {
       "call_id": "case-5",
@@ -396,7 +396,7 @@
       "reason": "Requested slot 09:00-10:00 is already full; no double booking, human review required.",
       "human_review": true,
       "schedule_updates": [],
-      "created_at": "2026-12-27T18:31:51.543651+00:00"
+      "created_at": "2026-12-28T08:55:33.466909+00:00"
     },
     {
       "call_id": "case-6",
@@ -405,7 +405,7 @@
       "reason": "Burning smell or fire risk requires urgent human assistance; stop using the appliance.",
       "human_review": true,
       "schedule_updates": [],
-      "created_at": "2026-12-27T18:31:51.550771+00:00"
+      "created_at": "2026-12-28T08:55:33.474826+00:00"
     },
     {
       "call_id": "case-7",
@@ -414,7 +414,7 @@
       "reason": "The question is not covered by the FAQ/price list; human follow-up required.",
       "human_review": true,
       "schedule_updates": [],
-      "created_at": "2026-12-27T18:31:51.559707+00:00"
+      "created_at": "2026-12-28T08:55:33.484191+00:00"
     },
     {
       "call_id": "case-8",
@@ -423,7 +423,7 @@
       "reason": "Customer asked not to be called again; future calls suppressed.",
       "human_review": false,
       "schedule_updates": [],
-      "created_at": "2026-12-27T18:31:51.566366+00:00"
+      "created_at": "2026-12-28T08:55:33.492106+00:00"
     }
   ]
 }

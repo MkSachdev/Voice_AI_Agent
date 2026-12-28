@@ -1,0 +1,92 @@
+[
+  {
+    "technician_id": "T01",
+    "technician": "Ravi Kumar",
+    "scheduled_date": "2026-12-29",
+    "slot": "09:00-10:00",
+    "visit_id": "V011",
+    "customer": "Waiting Customer One",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T01",
+    "technician": "Ravi Kumar",
+    "scheduled_date": "2026-12-29",
+    "slot": "10:00-11:00",
+    "visit_id": "V004",
+    "customer": "Imran Khan",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T01",
+    "technician": "Ravi Kumar",
+    "scheduled_date": "2026-12-29",
+    "slot": "11:00-12:00",
+    "visit_id": "V007",
+    "customer": "Kavita Joshi",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T02",
+    "technician": "Neha Patil",
+    "scheduled_date": "2026-12-29",
+    "slot": "09:00-10:00",
+    "visit_id": "V002",
+    "customer": "Arjun Mehta",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T02",
+    "technician": "Neha Patil",
+    "scheduled_date": "2026-12-29",
+    "slot": "10:00-11:00",
+    "visit_id": "V005",
+    "customer": "Priya Nair",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T02",
+    "technician": "Neha Patil",
+    "scheduled_date": "2026-12-29",
+    "slot": "11:00-12:00",
+    "visit_id": "V008",
+    "customer": "Amit Verma",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T03",
+    "technician": "Vikram Singh",
+    "scheduled_date": "2026-12-29",
+    "slot": "09:00-10:00",
+    "visit_id": "V003",
+    "customer": "Sunita Rao",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T03",
+    "technician": "Vikram Singh",
+    "scheduled_date": "2026-12-29",
+    "slot": "10:00-11:00",
+    "visit_id": "V006",
+    "customer": "Rohan Das",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T03",
+    "technician": "Vikram Singh",
+    "scheduled_date": "2026-12-29",
+    "slot": "11:00-12:00",
+    "visit_id": "V009",
+    "customer": "Neha Kulkarni",
+    "status": "booked"
+  },
+  {
+    "technician_id": "T03",
+    "technician": "Vikram Singh",
+    "scheduled_date": "2026-12-29",
+    "slot": "13:00-14:00",
+    "visit_id": "V010",
+    "customer": "Suresh Menon",
+    "status": "booked"
+  }
+]

@@ -1,0 +1,25 @@
+ technician_id |  technician  | scheduled_date |    slot     | visit_id |       customer       | status 
+---------------+--------------+----------------+-------------+----------+----------------------+--------
+ T01           | Ravi Kumar   | 2026-12-29     | 09:00-10:00 | V011     | Waiting Customer One | booked
+ T01           | Ravi Kumar   | 2026-12-29     | 10:00-11:00 | V004     | Imran Khan           | booked
+ T01           | Ravi Kumar   | 2026-12-29     | 11:00-12:00 | V007     | Kavita Joshi         | booked
+ T02           | Neha Patil   | 2026-12-29     | 09:00-10:00 | V002     | Arjun Mehta          | booked
+ T02           | Neha Patil   | 2026-12-29     | 10:00-11:00 | V005     | Priya Nair           | booked
+ T02           | Neha Patil   | 2026-12-29     | 11:00-12:00 | V008     | Amit Verma           | booked
+ T03           | Vikram Singh | 2026-12-29     | 09:00-10:00 | V003     | Sunita Rao           | booked
+ T03           | Vikram Singh | 2026-12-29     | 10:00-11:00 | V006     | Rohan Das            | booked
+ T03           | Vikram Singh | 2026-12-29     | 11:00-12:00 | V009     | Neha Kulkarni        | booked
+ T03           | Vikram Singh | 2026-12-29     | 13:00-14:00 | V010     | Suresh Menon         | booked
+(10 rows)
+
+ technician_id | scheduled_date | slot | count 
+---------------+----------------+------+-------
+(0 rows)
+
+ call_id | visit_id | customer_id |  event_type  |                           response_text                            |          created_at           
+---------+----------+-------------+--------------+--------------------------------------------------------------------+-------------------------------
+ case-3  | V001     | C001        | agent_prompt | Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule. | 2026-12-28 08:55:34.821621+00
+ case-3  | V001     | C001        | key          | 1                                                                  | 2026-12-28 08:55:34.821621+00
+ case-3  | V001     | C001        | text         | Actually, I will not be home                                       | 2026-12-28 08:55:34.821621+00
+(3 rows)
+

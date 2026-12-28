@@ -1,6 +1,6 @@
 # Voice AI Agent
 
-A voice-agent simulation for a home-appliance repair service. It confirms tomorrow's visits, collects appliance, address-landmark, and preferred-time details in English or Hindi, answers questions from a small FAQ/price list, and decides the next scheduling action.
+A voice-agent simulation for a home-appliance repair service. It confirms tomorrow's visits, collects appliance problem, address-landmark, and preferred-time-slot details in English or Hindi, answers questions from a small FAQ/price list, and decides the next scheduling action.
 
 The demo uses mock customers and phone numbers. It is a text simulation and does not place real calls.
 
@@ -19,20 +19,20 @@ The demo uses mock customers and phone numbers. It is a text simulation and does
 
 ```text
 Customer key / text / speech
-              |
-              v
-       Calling agent
-              |
-      +-------+--------+---------------------------+
-      |                |                           |
-      v                v                           v
- Detail agent       RAG agent                  Decision agent
- (structured JSON)  (FAQ retrieval)            (schedule / route)
-      |                |                           |
-      +-------+--------+-----------+---------------+
-              |                         |
-              v                         v
-      Final schedule + audit logs   Human handoff
+          |
+          v
+   Calling agent
+          |
+  +-------+--------+----------------------+
+  |               |                      |
+  v               v                      v
+Detail agent     RAG agent           Decision agent
+(structured JSON)(FAQ retrieval)      (schedule / route)
+  |               |                      |
+  +-------+-------+-----------+----------+
+          |                       |
+          v                       v
+Final schedule + audit logs   Human handoff
 ```
 
 The calling prompt is:
@@ -55,13 +55,21 @@ python scripts/run_demo.py
 python -m unittest discover -v
 ```
 
+For optional database or LangSmith configuration, create `.env` from `.env.example` and edit it locally. Do not commit `.env`.
+
 The demo writes results to:
 
+- `data/mock_data.json`
 - `data/demo_results.json`
 - `data/demo_store.json`
 - `data/demo_schedule_by_technician.json`
 - `data/mongo_saved_document.json`
 - `docs/test_case_results.md`
+
+With live database persistence enabled, it also writes:
+
+- `data/postgres_tomorrow_schedule.json`
+- `data/mongo_human_cases.json`
 
 ### Offline model
 
@@ -85,7 +93,37 @@ Double-booking protection uses three layers:
 
 The schema, seed data, and example queries are in `sql/`. MongoDB audit queries are in `mongo/`.
 
-For optional live database persistence, start the containers with `docker compose up -d`, configure `DATABASE_URL` and `MONGO_URL`, apply the SQL files, and rerun the demo.
+### Optional live database demo
+
+Start the containers:
+
+```bash
+docker compose up -d
+```
+
+Create `.env` from `.env.example` if needed and set these local values:
+
+```dotenv
+DATABASE_URL=postgresql://voice_ai_agent:voice_ai_agent@localhost:5432/voice_ai_agent
+MONGO_URL=mongodb://localhost:27017
+```
+
+On a fresh local database, load the schema and seed data:
+
+```bash
+docker compose exec -T postgres psql -U voice_ai_agent -d voice_ai_agent -f - < sql/postgres_schema.sql
+docker compose exec -T postgres psql -U voice_ai_agent -d voice_ai_agent -f - < sql/postgres_seed.sql
+python scripts/run_demo.py
+```
+
+Run the evidence queries:
+
+```bash
+docker compose exec -T postgres psql -U voice_ai_agent -d voice_ai_agent -f - < sql/queries.sql
+docker compose exec -T mongo mongosh --quiet "mongodb://localhost:27017/voice_ai_agent" < mongo/mongodb_queries.js
+```
+
+Use a fresh local database when repeating the seed and demo from scratch.
 
 ## Scenario tests
 
@@ -100,7 +138,29 @@ For optional live database persistence, start the containers with `docker compos
 | Unknown repair-cost question | RAG says it does not know and requests review | `human_review` |
 | “Do not call me again” | Suppress future calls | `do_not_call` |
 
-The generated report is available at [`docs/test_case_results.md`](docs/test_case_results.md).
+The generated report is available at [Scenario test results](docs/test_case_results.md).
+
+## LangSmith tracing
+
+With LangSmith credentials configured in the local `.env`, run:
+
+```bash
+python scripts/trace_demo.py
+```
+
+The script creates:
+
+- A successful trace for case 3.
+- An intentional failed trace for the failure-handling demonstration.
+
+Set any required LangSmith endpoint variables to match your account region. Do not commit your API keys.
+
+## Verification evidence
+
+- PostgreSQL schedule-by-technician query returned 10 rows.
+- Duplicate active technician-slot audit returned 0 rows.
+- MongoDB contains a saved case-6 transcript and case-4 extracted JSON.
+- MongoDB human-review queries returned cases 4, 5, 6, and 7.
 
 ## Documentation
 
@@ -108,22 +168,26 @@ The generated report is available at [`docs/test_case_results.md`](docs/test_cas
 - [Integration design](docs/integration_design.md)
 - [Scenario test results](docs/test_case_results.md)
 - [Bilingual JSON examples](data/fine_tuning.jsonl)
+- [PostgreSQL query results](docs/postgres_query_results.txt)
+- [MongoDB query results](docs/mongo_query_results.txt)
+- [Successful LangSmith trace](docs/langsmith_successful_case_3.json)
+- [Intentional failed LangSmith trace](docs/langsmith_intentional_failed_trace.json)
 
 ## Project structure
 
 ```text
-app/agents/    LangGraph nodes, state, prompts, and model adapters
-app/rag/       FAQ/price-list retriever
-app/db/        In-memory, PostgreSQL, and MongoDB persistence
-app/simulation.py  Scenario runner and tracing support
-data/          JSONL examples and generated demo artifacts
-docs/          Diagrams, test report, and integration design
-sql/           PostgreSQL schema, seed data, and queries
-mongo/         MongoDB audit queries
-scripts/       Demo and tracing helpers
-tests/         Automated tests
+app/agents/       LangGraph nodes, state, prompts, and model adapters
+app/rag/          FAQ/price-list retriever
+app/db/           In-memory, PostgreSQL, and MongoDB persistence
+app/simulation.py Scenario runner and tracing support
+data/             JSONL examples and generated demo artifacts
+docs/             Diagrams, test report, query results, and trace evidence
+sql/              PostgreSQL schema, seed data, and queries
+mongo/            MongoDB audit queries
+scripts/          Demo and tracing helpers
+tests/            Automated tests
 ```
 
 ## Limitations
 
-This is a text simulation with mock data, not a production telephony integration. The integration design describes the APIs, webhooks, and failure handling needed for a production deployment.
+This is a text simulation with mock data, not a production telephony integration. No real calls are placed and no model training is performed. The integration design describes the APIs, webhooks, database tables, and failure handling needed for a production deployment.

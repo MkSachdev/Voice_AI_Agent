@@ -1,0 +1,114 @@
+[
+  {
+    "_id": "6b322407a4a8bb1c06bb73a1",
+    "call_id": "case-7",
+    "visit_id": "V005",
+    "customer_id": "C005",
+    "events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "How much will the repair cost?"
+      }
+    ],
+    "extracted_json": {},
+    "rag_answer": "I don't have that information in our FAQ or price list. I'll pass this to a human.",
+    "decision": "human_review",
+    "reason": "The question is not covered by the FAQ/price list; human follow-up required.",
+    "human_review": true,
+    "created_at": "2026-12-28 08:55:35.214000"
+  },
+  {
+    "_id": "6b322407a4a8bb1c06bb739e",
+    "call_id": "case-6",
+    "visit_id": "V004",
+    "customer_id": "C004",
+    "events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "There is a burning smell from the refrigerator"
+      }
+    ],
+    "extracted_json": {},
+    "rag_answer": null,
+    "decision": "urgent_human_handoff",
+    "reason": "Burning smell or fire risk requires urgent human assistance; stop using the appliance.",
+    "human_review": true,
+    "created_at": "2026-12-28 08:55:35.213000"
+  },
+  {
+    "_id": "6b322407a4a8bb1c06bb7398",
+    "call_id": "case-4",
+    "visit_id": "V007",
+    "customer_id": "C007",
+    "events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "Come sometime after lunch, maybe"
+      }
+    ],
+    "extracted_json": {
+      "appliance_problem": null,
+      "landmark": null,
+      "preferred_time_slot": "after lunch",
+      "requested_slot": null,
+      "cancel_requested": false,
+      "reschedule_requested": false,
+      "unclear": true,
+      "urgent": false,
+      "do_not_call": false,
+      "language": "en",
+      "notes": ""
+    },
+    "rag_answer": null,
+    "decision": "unclear_details",
+    "reason": "Preferred time or details are unclear; human confirmation required.",
+    "human_review": true,
+    "created_at": "2026-12-28 08:55:35.212000"
+  },
+  {
+    "_id": "6b322407a4a8bb1c06bb739b",
+    "call_id": "case-5",
+    "visit_id": "V002",
+    "customer_id": "C002",
+    "events": [
+      {
+        "type": "agent_prompt",
+        "value": "Press 1 to confirm tomorrow's visit, 2 to cancel, 3 to reschedule."
+      },
+      {
+        "type": "text",
+        "value": "I want 09:00-10:00 but it is full"
+      }
+    ],
+    "extracted_json": {
+      "appliance_problem": null,
+      "landmark": null,
+      "preferred_time_slot": "09:00-10:00",
+      "requested_slot": "09:00-10:00",
+      "cancel_requested": false,
+      "reschedule_requested": false,
+      "unclear": false,
+      "urgent": false,
+      "do_not_call": false,
+      "language": "en",
+      "notes": "Customer reports that the requested slot is full."
+    },
+    "rag_answer": null,
+    "decision": "slot_conflict",
+    "reason": "Requested slot 09:00-10:00 is already full; no double booking, human review required.",
+    "human_review": true,
+    "created_at": "2026-12-28 08:55:35.212000"
+  }
+]
